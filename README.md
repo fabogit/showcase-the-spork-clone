@@ -1,4 +1,4 @@
-# showcase-the-spork-clone
+# the-spork-clone
 
 > A distributed restaurant reservation and discovery platform engineered as an event-driven Nx monorepo, decoupling API gateway edge routing from asynchronous domain microservices via RabbitMQ and polyglot persistence.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-**The-Spork** is a full-stack distributed ecosystem inspired by restaurant reservation systems (such as *TheFork*), built with an event-driven architecture (EDA) designed around an enterprise-grade **Nx workspace**. The platform separates edge client ingress, user identity, catalog discovery, table bookings, and rating aggregation into domain-bounded contexts coordinated asynchronously via RabbitMQ topic exchanges and synchronously via tRPC/REST.
+**the-spork-clone** is a full-stack distributed ecosystem inspired by restaurant reservation systems (such as *TheFork*), built with an event-driven architecture (EDA) designed around an enterprise-grade **Nx workspace**. The platform separates edge client ingress, user identity, catalog discovery, table bookings, and rating aggregation into domain-bounded contexts coordinated asynchronously via RabbitMQ topic exchanges and synchronously via tRPC/REST.
 
 * **Context:** Architectural proof-of-concept and scalable reference implementation demonstrating multi-tenant restaurant discovery, concurrent reservation orchestration, and eventual consistency across relational and document stores.
 * **Key Patterns:**
@@ -21,7 +21,7 @@
 ### Workspace Architecture Map
 
 ```
-The-Spork/
+the-spork-clone/
 ├── apps/
 │   ├── api-gateway/            # NestJS API Gateway: client ingress, auth routing, request validation
 │   └── api-gateway-e2e/        # End-to-end integration test suite powered by Jest & Axios
